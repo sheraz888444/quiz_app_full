@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "Basic JS Quiz",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which company created JavaScript?",
+        "options": ["Microsoft", "Netscape", "Google", "Apple"],
+        "answerIndex": 1
+      },
+      {
+        "id": "q2",
+        "text": "What is the keyword to declare a constant in JS?",
+        "options": ["var", "let", "const", "static"],
+        "answerIndex": 2
+      }
+    ]
+  }
+]
